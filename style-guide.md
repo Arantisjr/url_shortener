@@ -13,7 +13,7 @@ The designs were created to the following widths:
 
 ### Primary
 
-- Blue 400: hsl(180, 66%, 49%)
+- Blue 400: hsl(180, 66%, 49%) 
 - Purple 950: hsl(257, 27%, 26%)
 
 ### Secondary
